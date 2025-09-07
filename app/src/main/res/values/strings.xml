@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">AI Chat</string>
+    <string name="type_message">Type your message...</string>
+    <string name="send">Send</string>
+    <string name="you">You</string>
+    <string name="ai">AI</string>
+    <string name="chat_title">AI Chat</string>
+    <string name="sending">Sending...</string>
+    <string name="error_network">Network error occurred</string>
+    <string name="error_generic">Something went wrong</string>
+</resources>
